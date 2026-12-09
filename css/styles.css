@@ -344,9 +344,18 @@ tbody tr:hover {
     border-color: #235d46;
 }
 
+/* Camps que no compleixen les restriccions (un cop l'usuari hi ha escrit) */
 .form-field input:invalid:not(:placeholder-shown),
-.form-field textarea:invalid:not(:placeholder-shown) {
+.form-field textarea:invalid:not(:placeholder-shown),
+.form-field input:user-invalid,
+.form-field textarea:user-invalid {
     border-color: #ae342d;
+    background: #fdf3f2;
+}
+
+.form-field input:valid:not(:placeholder-shown),
+.form-field textarea:valid:not(:placeholder-shown) {
+    border-color: #3f8a5f;
 }
 
 .form-note {
@@ -363,6 +372,22 @@ tbody tr:hover {
 
 .site-footer p {
     margin: 0;
+}
+
+/* Tauletes (fins a 768px): galeria a dues columnes i títols més petits. */
+@media (max-width: 768px) {
+    .gallery figure {
+        flex-basis: calc(50% - 8px);
+    }
+
+    .intro h1,
+    .page-heading h1 {
+        font-size: 2.4rem;
+    }
+
+    .simple-grid .card {
+        flex-basis: 100%;
+    }
 }
 
 /* En pantalles estretes, el menú passa a dues línies i els blocs ocupen l'ample disponible. */

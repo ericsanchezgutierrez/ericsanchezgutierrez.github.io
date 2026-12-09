@@ -26,15 +26,15 @@
             <p>Els camps marcats amb * són obligatoris.</p>
         </section>
 
-        <section class="content-section">
+        <div class="content-section">
             <form class="contact-form">
                 <div class="form-field">
                     <label for="nom">Nom i cognoms <span class="required-mark">*</span></label>
-                    <input id="nom" name="nom" type="text" placeholder="El teu nom i cognoms" minlength="2" maxlength="80" required>
+                    <input id="nom" name="nom" type="text" placeholder="El teu nom i cognoms" minlength="2" maxlength="80" pattern="[A-Za-zÀ-ÿ·' \-]+" title="Només lletres, espais, apòstrofs i guionets" autocomplete="name" required>
                 </div>
                 <div class="form-field">
                     <label for="email">Adreça electrònica <span class="required-mark">*</span></label>
-                    <input id="email" name="email" type="email" placeholder="nom@exemple.cat" maxlength="120" required>
+                    <input id="email" name="email" type="email" placeholder="nom@exemple.cat" maxlength="120" autocomplete="email" required>
                 </div>
                 <div class="form-field">
                     <label for="assumpte">Assumpte <span class="required-mark">*</span></label>
@@ -47,7 +47,7 @@
                 <button class="button" type="submit">Envia el missatge</button>
                 <p class="form-note">Aquest formulari és demostratiu: l’enviament real encara no està configurat.</p>
             </form>
-        </section>
+        </div>
     </main>
 
     <footer class="site-footer">
